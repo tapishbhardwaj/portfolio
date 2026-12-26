@@ -1,45 +1,73 @@
-# Tapish Bhardwaj — Personal Portfolio
+# Tapish Bhardwaj | Frontend Developer Portfolio
 
-A classic-minimal, dark-editorial personal portfolio built with **React 19**, **TypeScript**, **Redux Toolkit**, **Vite**, and custom CSS.
+<p align="center">
+  <a href="https://tapishbhardwaj.github.io/portfolio/">
+    <strong>🌐 View Live Portfolio</strong>
+  </a>
+</p>
 
-## Quick Start
+Welcome to my personal portfolio! I'm **Tapish Bhardwaj**, a BCA student and Frontend Developer passionate about building responsive, user-friendly web applications.
 
-```bash
-npm install
-npm run dev      # Start local dev server
-npm run build    # Type-check and build production bundle into dist/
-npm run preview  # Preview the production build locally
-```
+## 🚀 About Me
 
-## Replacing Placeholders & Personalizing
+- 🎓 BCA Student at TC Business School, RTU.
+- 💻 Interested in Frontend Development and modern web technologies.
+- 🌱 Continuously learning and improving my development skills.
+- ✍️ Interested in Script & Story Writing.
 
-1. **Profile Portrait**
-   - Save your professional headshot to `public/images/profile.jpg`.
-   - Open `src/data/profile.ts` and uncomment:
-     ```ts
-     portraitUrl: '/images/profile.jpg',
-     ```
+## 🛠️ Tech Stack
 
-2. **Project Screenshots** *(optional — cards already include faithful miniature UI previews)*
-   - Place screenshots in `public/images/projects/`.
-   - Open `src/data/projects.ts` and uncomment the `image` line on any project entry.
+- **Frontend:** HTML5, CSS3, JavaScript, React.js
+- **Languages:** TypeScript, JavaScript
+- **State Management:** Redux Toolkit
+- **Styling:** CSS3, Tailwind CSS
+- **Tools:** Git, GitHub, VS Code, Vite
 
-3. **Resume PDF**
-   - Already wired to `public/resume.pdf` (copied from `Tapish_Bhardwaj_Resume.pdf`).
-   - Replace `public/resume.pdf` whenever you update your resume.
+## ✨ Portfolio Sections
 
-4. **Silent Contact Form Delivery (Formspree)** *(optional)*
-   - By default, validated form submissions open a pre-filled `mailto:` draft in the visitor's email client or let them copy the message in one click.
-   - To send submissions silently without leaving the site, copy `.env.example` to `.env` and add your Formspree endpoint:
-     ```env
-     VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/yourFormId
-     ```
-   - Restart `npm run dev` or rebuild with `npm run build`.
+- About Me
+- Skills
+- Projects
+- Education
+- Experience
+- Achievements
+- Certifications
+- Contact
 
-## Architecture
+## 📂 Featured Projects
 
-- `src/redux/` — Redux Toolkit store with `themeSlice` (persisted dark/light mode) and `projectSlice` (category filter, search query, and Quick View modal state).
-- `src/data/` — Structured personal info, verified project links, skills, education timeline, and certificates.
-- `src/components/` — Reusable UI primitives (`Navbar`, `Footer`, `ProjectCard`, `ProjectPreview`, `ProjectModal`, `TechMarquee`, `BackToTop`, `Reveal`).
-- `src/sections/` — Single-page sections (`Hero`, `About`, `Skills`, `Projects`, `Experience`, `Education`, `Certifications`, `Achievements`, `Contact`).
-- `src/styles/` — Design tokens (`tokens.css`), typography & accessibility base (`global.css`), motion & reduced-motion rules (`animations.css`), components, and section layouts.
+Explore my projects through the portfolio:
+
+- [Media Search](https://tapishbhardwaj.github.io/media-search/)
+- [Weather App](https://tapishbhardwaj.github.io/weather-app/)
+- [TaskFlow Todo](https://tapishbhardwaj.github.io/taskflow-todo-app/)
+- [Expense Tracker](https://tapishbhardwaj.github.io/Expense-Tracker/)
+- [Birthday Website](https://tapishbhardwaj.github.io/birthday-website/)
+
+## 🎓 Education
+
+**Bachelor of Computer Applications (BCA)**  
+TC Business School, Rajasthan Technical University  
+Expected Graduation: 2027
+
+## 🏆 Achievement
+
+- Participated in State-Level Hockey Competition.
+
+## 📜 Certifications
+
+- Introduction to Artificial Intelligence – Simplilearn
+- Introduction to Generative AI Studio – Simplilearn
+- Introduction to Front-End Development – Simplilearn
+- Introduction to Data Science – Cisco
+
+## 📬 Connect With Me
+
+- **GitHub:** [tapishbhardwaj](https://github.com/tapishbhardwaj)
+- **LinkedIn:** [Tapish Bhardwaj](https://www.linkedin.com/in/tapish-bhardwaj-679569408/)
+
+---
+
+<p align="center">
+  ⭐ If you like my work, feel free to explore my projects!
+</p>
