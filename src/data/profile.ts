@@ -13,8 +13,8 @@ export const PROFILE: ProfileData = {
   phoneHref: 'tel:+918529922144',
   githubUrl: 'https://github.com/tapishbhardwaj',
   linkedinUrl: 'https://www.linkedin.com/in/tapish-bhardwaj-679569408/',
-  resumeUrl: '/resume.pdf',
-  portraitUrl: '/images/profile.jpg',
+  resumeUrl: `${import.meta.env.BASE_URL}resume.pdf`,
+  portraitUrl: `${import.meta.env.BASE_URL}images/profile.jpg`,
   heroIntro:
     "I'm a BCA student and frontend developer passionate about building responsive, user-friendly web applications. I enjoy creating clean interfaces, solving problems, and continuously learning modern web technologies.",
   aboutIntro:
