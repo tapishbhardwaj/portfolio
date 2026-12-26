@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0B0B0F"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-weight="700" font-size="25" letter-spacing="-0.06em" fill="#F4F4F6">TB<tspan fill="#8B5CF6">.</tspan></text>
+</svg>

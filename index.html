@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0B0F" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>Tapish Bhardwaj — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Tapish Bhardwaj, a BCA student and Frontend Developer from Jaipur, Rajasthan building responsive, user-friendly web applications with React, TypeScript, Redux Toolkit, and modern CSS."
+    />
+    <meta
+      name="keywords"
+      content="Tapish Bhardwaj, Frontend Developer, React Developer, TypeScript, Redux Toolkit, Jaipur, BCA, Web Developer Portfolio"
+    />
+    <meta name="author" content="Tapish Bhardwaj" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tapish Bhardwaj — Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Responsive, user-friendly web applications crafted with React, TypeScript, Redux Toolkit, and modern web standards."
+    />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tapish Bhardwaj — Frontend Developer" />
+    <meta
+      name="twitter:description"
+      content="BCA student and Frontend Developer based in Jaipur, Rajasthan, India."
+    />
+
+    <!-- Editorial Google Fonts: Plus Jakarta Sans + Instrument Serif + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('tb-portfolio-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', saved === 'dark' ? '#0B0B0F' : '#F6F6FA');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
