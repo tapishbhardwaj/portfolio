@@ -24,7 +24,7 @@ export function ProjectCard({ project, featuredLayout = false }: ProjectCardProp
         className="project-card__media"
         role="button"
         tabIndex={0}
-        aria-label={`Inspect details for ${project.title}`}
+        aria-label={`Open larger preview for ${project.title}`}
         onClick={handleOpenDetails}
         onKeyDown={(e) => {
           if (e.key === 'Enter' || e.key === ' ') {
@@ -36,7 +36,7 @@ export function ProjectCard({ project, featuredLayout = false }: ProjectCardProp
         <ProjectPreview project={project} />
         <span className="project-card__inspect-pill" aria-hidden="true">
           <Expand size={12} />
-          Quick View
+          Preview
         </span>
       </div>
 

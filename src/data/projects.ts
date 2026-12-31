@@ -10,6 +10,34 @@ export const PROJECT_FILTERS: ProjectCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: 'nexora-studio',
+    title: 'Nexora Studio',
+    shortTitle: 'Nexora Studio',
+    summary:
+      'A dark editorial digital creative agency concept website featuring bold typography, filterable case studies with detail drawers, interactive service accordions, and a validated EmailJS inquiry form.',
+    category: ['React'],
+    primaryStack: 'React · TypeScript',
+    technologies: [
+      'React.js',
+      'TypeScript',
+      'Tailwind CSS',
+      'Motion',
+      'Vite',
+      'EmailJS',
+    ],
+    githubUrl: 'https://github.com/tapishbhardwaj/nexora-studio',
+    liveUrl: 'https://tapishbhardwaj.github.io/nexora-studio/',
+    previewVariant: 'nexora-studio',
+    image: `${import.meta.env.BASE_URL}images/projects/nexora-studio.jpg`,
+    statusLabel: 'Live Demo',
+    highlights: [
+      'Dark editorial layout with bold typography, electric orange accents, sticky navigation, and reduced-motion accessibility.',
+      'Filterable concept work showcase (Brand, Web, Motion, Product) with detailed case-study drawers and inter-project navigation.',
+      'Interactive services accordion outlining deliverables and timelines, paired with a four-step creative process overview.',
+      'Validated inquiry form powered by EmailJS with email fallback, automated via GitHub Actions on GitHub Pages.',
+    ],
+  },
+  {
     id: 'media-search',
     title: 'Media Search Application',
     shortTitle: 'Media Search',
@@ -28,9 +56,8 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/tapishbhardwaj/media-search',
     liveUrl: 'https://tapishbhardwaj.github.io/media-search/',
     previewVariant: 'media-search',
-    // image: '/images/projects/media-search.png',
-    featured: true,
-    statusLabel: 'Featured App',
+    image: `${import.meta.env.BASE_URL}images/projects/media-search.jpg`,
+    statusLabel: 'Live Demo',
     highlights: [
       'Unified keyword search across photos (Unsplash API), videos (Pixabay API), and GIFs (GIPHY API).',
       'Centralized state management with Redux Toolkit for search queries, tabs, results, and saved collections.',
@@ -57,7 +84,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/tapishbhardwaj/weather-app',
     liveUrl: 'https://tapishbhardwaj.github.io/weather-app/',
     previewVariant: 'weather',
-    // image: '/images/projects/weather-app.png',
+    image: `${import.meta.env.BASE_URL}images/projects/weather-app.jpg`,
     statusLabel: 'Live Demo',
     highlights: [
       'City search paired with autocomplete suggestions powered by the Open-Meteo Geocoding API.',
@@ -78,7 +105,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/tapishbhardwaj/taskflow-todo-app',
     liveUrl: 'https://tapishbhardwaj.github.io/taskflow-todo-app/',
     previewVariant: 'taskflow',
-    // image: '/images/projects/taskflow.png',
+    image: `${import.meta.env.BASE_URL}images/projects/taskflow-todo.jpg`,
     statusLabel: 'Live Demo',
     highlights: [
       'Create tasks, mark items complete, double-click to edit inline, and remove single or all tasks.',
@@ -99,7 +126,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/tapishbhardwaj/Expense-Tracker',
     liveUrl: 'https://tapishbhardwaj.github.io/Expense-Tracker/',
     previewVariant: 'expense-tracker',
-    // image: '/images/projects/expense-tracker.png',
+    image: `${import.meta.env.BASE_URL}images/projects/expense-tracker.jpg`,
     statusLabel: 'Live Demo',
     highlights: [
       'Log transactions with description, amount, category, and Expense/Income entry type.',
@@ -120,7 +147,7 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/tapishbhardwaj/birthday-website',
     liveUrl: 'https://tapishbhardwaj.github.io/birthday-website/',
     previewVariant: 'birthday',
-    // image: '/images/projects/birthday-website.png',
+    image: `${import.meta.env.BASE_URL}images/projects/birthday-website.jpg`,
     statusLabel: 'Interactive Site',
     highlights: [
       'Floating ambient particles and responsive celebratory layout with smooth CSS transitions.',

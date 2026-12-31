@@ -56,7 +56,7 @@ export function ProjectModal() {
         </button>
 
         <div className="modal-card__preview">
-          <ProjectPreview project={project} />
+          <ProjectPreview project={project} fit="contain" />
         </div>
 
         <div className="modal-card__content">

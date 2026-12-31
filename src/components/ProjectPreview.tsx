@@ -2,6 +2,7 @@ import type { ProjectItem } from '../types/portfolio';
 
 interface ProjectPreviewProps {
   project: ProjectItem;
+  fit?: 'cover' | 'contain';
 }
 
 /**
@@ -9,14 +10,15 @@ interface ProjectPreviewProps {
  * Otherwise renders a crisp, dark-harmonized miniature UI preview modeled after the
  * actual deployed app's verified features and layout.
  */
-export function ProjectPreview({ project }: ProjectPreviewProps) {
+export function ProjectPreview({ project, fit = 'cover' }: ProjectPreviewProps) {
   if (project.image) {
     return (
       <img
         src={project.image}
-        alt={`${project.title} preview screenshot`}
-        className="project-card__real-img"
+        alt={`${project.title} landing page screenshot`}
+        className={`project-card__real-img ${fit === 'contain' ? 'project-card__real-img--contain' : ''}`.trim()}
         loading="lazy"
+        decoding="async"
       />
     );
   }

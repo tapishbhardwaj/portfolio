@@ -19,6 +19,7 @@ export type ProjectCategory =
   | 'Local Storage';
 
 export type ProjectPreviewVariant =
+  | 'nexora-studio'
   | 'media-search'
   | 'weather'
   | 'taskflow'
